@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Buy Crops</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Buy Fresh Crops</h1>
+<nav>
+    <a href="about.html">About</a>
+        <a href="buy.html">Buy</a>
+        <a href="upload.html">Upload</a>
+        <a href="equipment.html">Equipment</a>
+        <a href="soil.html">Soil Report</a>
+        <a href="predictions.html">Predictions</a>
+        <a href="help.html">Help</a>
+</nav></header>
+
+<section class="products">
+    <div class="product-card" >
+        <img src="https://static.vecteezy.com/system/resources/previews/046/368/337/non_2x/jasmine-rice-or-uncooked-rice-in-burlap-sack-on-wooden-table-with-the-rice-field-background-photo.jpg" width="500",height="500">
+        <h3>Rice</h3>
+        <p>₹40/kg</p>
+        <form action="buy.php" method="POST">
+    <input type="hidden" name="crop_id" value="1">
+   
+   <input type="hidden" name="price" value="40">
+   
+
+   <input type="number" name="quantity" placeholder="Quantity" required>
+   
+   <input type="text" name="delivery_area" placeholder="Delivery Area" required>
+
+    <button type="submit" name="buy" onclick="buyAlert()">Buy Now</button>
+</form></div>
+        <div class="product-card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.ffPBMlnJjZcPsTaCZDQnqgHaG_?rs=1&pid=ImgDetMain&o=7&rm=3" width="500",height="500">
+        <h3>dal</h3>
+        <p>₹40/kg</p>
+        <form action="buy.php" method="POST">
+    <input type="hidden" name="crop_id" value="2">
+    <input type="hidden" name="price" value="40">
+
+    <input type="number" name="quantity" placeholder="Quantity" required>
+    <input type="text" name="delivery_area" placeholder="Delivery Area" required>
+
+    <button type="submit" name="buy" onclick="buyAlert()">Buy Now</button>
+</form>
+    
+</section>
+
+<script src="script.js">
+    
+
+
+</script>
+</body>
+</html>
